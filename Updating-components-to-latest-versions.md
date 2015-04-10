@@ -1,5 +1,5 @@
 # Updating Pi MusicBox components to latest versions
-**Warning! Updating is not officially supported from authors of Pi MusicBox.**
+**Warning! Updating is not officially supported by authors of Pi MusicBox.**
 
 **Updating Python packages will currently break Subsonic support (and probably other things).**
 
@@ -41,6 +41,6 @@ To do the fix-ups and start Mopidy run these shell commands via SSH:
     sed -i 's/static_dir \=.*/static_dir = \/opt\/webclient/g' /boot/config/settings.ini
     rm /opt/webclient
     mkdir /opt/webclient
-    echo -e "<html><head><meta http-equiv=\"refresh\" content=\"0; URL=/musicbox_webclient/index.html\"></head><body></body></html>" > /opt/webclient/index.html
+    echo -e "<html><head><meta http-equiv=\"refresh\" content=\"0; URL=/musicbox_webclient/index.html\"></head><body>Web interface moved, <a href=\"/musicbox_webclient/index.html\">click here</a></body></html>" > /opt/webclient/index.html
     service mopidy restart
     service monit start
