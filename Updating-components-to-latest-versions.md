@@ -1,5 +1,7 @@
 # Updating Pi MusicBox components to latest versions
-Updating is divided into several steps. Steps should be made in sequence they are mentioned.
+Updating is divided into several steps. Steps should be made in sequence they are mentioned. To do the update SSH must be enabled. 
+
+**Upon failure this procedure can render Pi MusicBox unbootable. Please be ready to reinstall Pi MusicBox in worst case!**
 
 ## 1. Updating Pi MusicBox scripts
 Updated scripts are required for Raspbian update.
