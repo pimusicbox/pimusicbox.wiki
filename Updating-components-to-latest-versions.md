@@ -1,4 +1,8 @@
 # Updating Pi MusicBox components to latest versions
+**Warning! Updating is not officially supported from authors of Pi MusicBox.**
+
+**Updating Python packages will currently break Subsonic support (and probably other things).**
+
 Updating is divided into several steps. Steps should be made in sequence they are mentioned. To do the update SSH must be enabled. 
 
 **Upon failure this procedure can render Pi MusicBox unbootable. Please be ready to reinstall Pi MusicBox in worst case!**
