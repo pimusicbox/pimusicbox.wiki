@@ -1,5 +1,5 @@
 # Setting up alarm clock on Pi MusicBox
-**Warning! Alarm clock is not supported by authors of Pi MusicBox.**
+**Warning! Alarm clock is not officially supported by authors of Pi MusicBox.**
 
 Setting up alarm clock is divided into several steps. Steps should be made in sequence they are mentioned. To set up alarm clock SSH must be enabled. 
 
