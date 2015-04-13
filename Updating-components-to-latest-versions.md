@@ -27,11 +27,12 @@ To update Raspbian (and reboot) run these shell commands via SSH:
 Mopidy is music server which is used as core of Pi MusicBox music/media subsystem. Mopidy and its plugins are Python packages.
 To stop Mopidy and update all installed Python packages from PyPI repository run these shell commands via SSH:
 
-    apt-get -y install build-essential python-dev
+    apt-get -y install build-essential python-dev libffi-dev
     service monit stop
     service mopidy stop
+    pip install requests[security]
     pip install -U pip
-    pip freeze --local | grep -v '^\-e' | cut -d = -f 1  | xargs -n1 pip install -U
+    pip freeze --local | grep -v '^\-e' | cut -d = -f 1  | xargs -n1 pip install -U --no-deps
 
 ## 4. Fix-ups after Python packages update
 There are a few things which must be fixed/reconfigured after Mopidy-MusicBox-Webclient (one of Python packages) update.
