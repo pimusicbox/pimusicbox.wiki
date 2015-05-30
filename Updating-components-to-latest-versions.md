@@ -32,7 +32,8 @@ To stop Mopidy and update all installed Python packages from PyPI repository run
     service mopidy stop
     pip install requests[security]
     pip install -U pip
-    pip freeze --local | grep -v '^\-e' | cut -d = -f 1  | xargs -n1 pip install -U --no-deps
+    pip freeze --local | grep -v '^\-e' | cut -d = -f 1  > ~/pip-packages.txt
+    pip install -U --no-deps -r ~/pip-packages.txt
 
 ## 4. Fix-ups after Python packages update
 There are a few things which must be fixed/reconfigured after Mopidy-MusicBox-Webclient (one of Python packages) update.
